@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "b323b853dc0ceecbf7737c84c59742693aff1be225863ccd631669cdfff6fa2f"
+      "sha256": "63d4175aca6bb5eab8f5294fc62e941bc9883cd843bb3a038414b827054a62e3"
     },
     {
       "file": "usr/bin/magisk",
@@ -143,7 +143,7 @@
     {
       "file": "usr/lib/libvirglrenderer.so",
       "source": "prebuilt",
-      "sha256": "7f3a5b46901c5c7a87f6fb50a68f833b7735168adcf85426d812011dd2f38b84"
+      "sha256": "2cb8d537a2de28da458c373ed5ee693c5c3fbf9db471b75dd9041aae4fe8ad2c"
     },
     {
       "file": "usr/lib/libvncserver.so",
@@ -274,6 +274,11 @@
       "file": "usr/lib/modules/match.json",
       "source": "prebuilt",
       "sha256": "706cd2288713281bcb484a500f48895b8b9fc4bfc886ec195665fc33de8fc223"
+    },
+    {
+      "file": "usr/lib/vulkan.radeon.so",
+      "source": "prebuilt",
+      "sha256": "2032574659edba04e759acef8c6cd7e94e8040eb0314b1d48756a93360274bfe"
     },
     {
       "file": "usr/share/droidvm/agent/run.sh",
