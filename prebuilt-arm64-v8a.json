@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "ca7167a7d4e1d6a86c0280f542e78cbe31dfe2dce826aa8a7877df94aca2e562"
+      "sha256": "3048ce3968ba3b37dc234614b79781a8137f4d7cb8aaa2ec9b26f1a146eeabae"
     },
     {
       "file": "usr/bin/magisk",
@@ -148,7 +148,7 @@
     {
       "file": "usr/lib/libvirglrenderer.so",
       "source": "prebuilt",
-      "sha256": "3b472389e6f3aa6c8d5401f61d48b51ad839b367767f8e251f4c7d9589553e01"
+      "sha256": "daa2864e1cb59374d3d43335e2593d84844fea29824a3a98217e0745f4329538"
     },
     {
       "file": "usr/lib/libvncserver.so",
