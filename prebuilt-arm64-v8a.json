@@ -148,7 +148,7 @@
     {
       "file": "usr/lib/libvirglrenderer.so",
       "source": "prebuilt",
-      "sha256": "0d52ecf7f190882dffe6a86c123ffdce9c0f938ca1c21645db2f1e881cd58a58"
+      "sha256": "beba0df477cef0da029f99127b19d92fca28bef7292b16dabf1176e5effc9c25"
     },
     {
       "file": "usr/lib/libvncserver.so",
