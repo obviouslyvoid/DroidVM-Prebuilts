@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "64b1cfcf73c81c7f5118d7fef2b8b6c74a7eba5b749be41128f3dfff86d36143"
+      "sha256": "c1696fd7b00e948d609483950d74f63be07b8343c08df8677618dbe4fc085c2d"
     },
     {
       "file": "usr/bin/magisk",
