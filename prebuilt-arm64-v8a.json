@@ -8,7 +8,7 @@
     {
       "file": "bin/gvswitch",
       "source": "prebuilt",
-      "sha256": "0c0fda9230ce36baa977130e46b301cf0d4f8b3c02464dbb2109a7e307c4a2d1"
+      "sha256": "d37941385a673521022b10dcc7a0f742a8f9f75b09a61cd032446bdea4331c87"
     },
     {
       "file": "bin/lbx",
@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "9a1bb8c64040bd632a6c17b1f6bac599cd6e4861169c1e4deb55d737c4bffaac"
+      "sha256": "d31364d243b90a4341b66a70a7e2b926f2f26ecdbf54af796098ff557cb7b9da"
     },
     {
       "file": "usr/bin/magisk",
@@ -73,7 +73,7 @@
     {
       "file": "usr/bin/wintool",
       "source": "prebuilt",
-      "sha256": "1e9aa457c75b11f83ec67f60eb43f2e6a4b983cea55f883ead5b9dcb3076ffa7"
+      "sha256": "a6a3b3672ea89c5b07923fdf23d2fed3ea566a0221ac87c7c666b8f89aca7f89"
     },
     {
       "file": "usr/lib/android.hardware.graphics.common-V7-ndk.so",
